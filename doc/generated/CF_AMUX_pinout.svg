@@ -1,42 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="506" height="470" viewBox="0 0 506 470">
+<svg xmlns="http://www.w3.org/2000/svg" width="506" height="346" viewBox="0 0 506 346">
 <rect width="100%" height="100%" fill="white"/>
 <text x="253" y="22" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#111">CF_AMUX</text>
-<rect x="148" y="48" width="210" height="350" fill="#f7f7f7" stroke="#222" stroke-width="1.5"/>
-<text x="253" y="228" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333">CF_AMUX</text>
+<rect x="148" y="48" width="210" height="196" fill="#f7f7f7" stroke="#222" stroke-width="1.5"/>
+<text x="253" y="151" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333">CF_AMUX</text>
 <line x1="148" y1="69" x2="130" y2="69" stroke="#222" stroke-width="1.25"/>
-<text x="124" y="73" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">t2b_hv</text>
+<polygon points="141.5,69 136.5,66.5 136.5,71.5" fill="#222"/>
+<text x="124" y="73" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">enpdb_hv</text>
 <line x1="148" y1="91" x2="130" y2="91" stroke="#222" stroke-width="1.25"/>
-<text x="124" y="95" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">t2a_hv</text>
+<polygon points="141.5,91 136.5,88.5 136.5,93.5" fill="#222"/>
+<text x="124" y="95" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">holdb_hv</text>
 <line x1="148" y1="113" x2="130" y2="113" stroke="#222" stroke-width="1.25"/>
-<text x="124" y="117" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">t2c_hv</text>
+<polygon points="141.5,113 136.5,110.5 136.5,115.5" fill="#222"/>
+<text x="124" y="117" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">start_hv</text>
 <line x1="148" y1="135" x2="130" y2="135" stroke="#222" stroke-width="1.25"/>
-<text x="124" y="139" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">t2d_hv</text>
+<polygon points="141.5,135 136.5,132.5 136.5,137.5" fill="#222"/>
+<text x="124" y="139" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vda</text>
 <line x1="148" y1="157" x2="130" y2="157" stroke="#222" stroke-width="1.25"/>
-<text x="124" y="161" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">enpdb_hv</text>
+<polygon points="141.5,157 136.5,154.5 136.5,159.5" fill="#222"/>
+<text x="124" y="161" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vda_shield</text>
 <line x1="148" y1="179" x2="130" y2="179" stroke="#222" stroke-width="1.25"/>
-<text x="124" y="183" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">holdb_hv</text>
+<polygon points="141.5,179 136.5,176.5 136.5,181.5" fill="#222"/>
+<text x="124" y="183" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vnba</text>
 <line x1="148" y1="201" x2="130" y2="201" stroke="#222" stroke-width="1.25"/>
-<text x="124" y="205" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">start_hv</text>
+<polygon points="141.5,201 136.5,198.5 136.5,203.5" fill="#222"/>
+<text x="124" y="205" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vpbd</text>
 <line x1="148" y1="223" x2="130" y2="223" stroke="#222" stroke-width="1.25"/>
-<text x="124" y="227" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vda</text>
-<line x1="148" y1="245" x2="130" y2="245" stroke="#222" stroke-width="1.25"/>
-<text x="124" y="249" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vda_shield</text>
-<line x1="148" y1="267" x2="130" y2="267" stroke="#222" stroke-width="1.25"/>
-<text x="124" y="271" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vnba</text>
-<line x1="148" y1="289" x2="130" y2="289" stroke="#222" stroke-width="1.25"/>
-<text x="124" y="293" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vpbd</text>
-<line x1="148" y1="311" x2="130" y2="311" stroke="#222" stroke-width="1.25"/>
-<text x="124" y="315" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vpmp</text>
-<line x1="148" y1="333" x2="130" y2="333" stroke="#222" stroke-width="1.25"/>
-<text x="124" y="337" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">sw_on_lv</text>
-<line x1="148" y1="355" x2="130" y2="355" stroke="#222" stroke-width="1.25"/>
-<text x="124" y="359" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vssa_shield</text>
-<line x1="148" y1="377" x2="130" y2="377" stroke="#222" stroke-width="1.25"/>
-<text x="124" y="381" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">t1_hv</text>
-<line x1="160" y1="398" x2="160" y2="412" stroke="#222" stroke-width="1.25"/>
-<text x="160" y="426" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="10" fill="#111">vpwr</text>
-<line x1="253" y1="398" x2="253" y2="412" stroke="#222" stroke-width="1.25"/>
-<text x="253" y="426" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="10" fill="#111">vssa</text>
-<line x1="346" y1="398" x2="346" y2="412" stroke="#222" stroke-width="1.25"/>
-<text x="346" y="426" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="10" fill="#111">vgnd</text>
+<polygon points="141.5,223 136.5,220.5 136.5,225.5" fill="#222"/>
+<text x="124" y="227" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vpmp</text>
+<line x1="358" y1="80" x2="376" y2="80" stroke="#222" stroke-width="1.25"/>
+<polygon points="364.5,80 369.5,77.5 369.5,82.5" fill="#222"/>
+<text x="382" y="84" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">sw_on_lv</text>
+<line x1="358" y1="102" x2="376" y2="102" stroke="#222" stroke-width="1.25"/>
+<polygon points="364.5,102 369.5,99.5 369.5,104.5" fill="#222"/>
+<text x="382" y="106" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">vssa_shield</text>
+<line x1="358" y1="124" x2="376" y2="124" stroke="#222" stroke-width="1.25"/>
+<polygon points="360.5,124 365.5,121.5 365.5,126.5" fill="#222"/>
+<polygon points="373.5,124 368.5,121.5 368.5,126.5" fill="#222"/>
+<text x="382" y="128" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">t2b_hv</text>
+<line x1="358" y1="146" x2="376" y2="146" stroke="#222" stroke-width="1.25"/>
+<polygon points="360.5,146 365.5,143.5 365.5,148.5" fill="#222"/>
+<polygon points="373.5,146 368.5,143.5 368.5,148.5" fill="#222"/>
+<text x="382" y="150" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">t2a_hv</text>
+<line x1="358" y1="168" x2="376" y2="168" stroke="#222" stroke-width="1.25"/>
+<polygon points="360.5,168 365.5,165.5 365.5,170.5" fill="#222"/>
+<polygon points="373.5,168 368.5,165.5 368.5,170.5" fill="#222"/>
+<text x="382" y="172" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">t2c_hv</text>
+<line x1="358" y1="190" x2="376" y2="190" stroke="#222" stroke-width="1.25"/>
+<polygon points="360.5,190 365.5,187.5 365.5,192.5" fill="#222"/>
+<polygon points="373.5,190 368.5,187.5 368.5,192.5" fill="#222"/>
+<text x="382" y="194" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">t2d_hv</text>
+<line x1="358" y1="212" x2="376" y2="212" stroke="#222" stroke-width="1.25"/>
+<polygon points="360.5,212 365.5,209.5 365.5,214.5" fill="#222"/>
+<polygon points="373.5,212 368.5,209.5 368.5,214.5" fill="#222"/>
+<text x="382" y="216" text-anchor="start" font-family="Menlo, Consolas, monospace" font-size="11" fill="#111">t1_hv</text>
+<line x1="160" y1="244" x2="160" y2="258" stroke="#222" stroke-width="1.25"/>
+<text x="160" y="272" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="10" fill="#111">vpwr</text>
+<line x1="253" y1="244" x2="253" y2="258" stroke="#222" stroke-width="1.25"/>
+<text x="253" y="272" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="10" fill="#111">vssa</text>
+<line x1="346" y1="244" x2="346" y2="258" stroke="#222" stroke-width="1.25"/>
+<text x="346" y="272" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="10" fill="#111">vgnd</text>
+<rect x="28" y="306" width="10" height="8" fill="#f7f7f7" stroke="#222" stroke-width="1"/>
+<polygon points="25.5,310 20.5,307.5 20.5,312.5" fill="#222"/>
+<text x="54" y="314" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333">input</text>
+<rect x="109" y="306" width="10" height="8" fill="#f7f7f7" stroke="#222" stroke-width="1"/>
+<polygon points="128.5,310 123.5,307.5 123.5,312.5" fill="#222"/>
+<text x="135" y="314" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333">output</text>
+<rect x="196.2" y="306" width="10" height="8" fill="#f7f7f7" stroke="#222" stroke-width="1"/>
+<polygon points="188.7,310 193.7,307.5 193.7,312.5" fill="#222"/>
+<polygon points="215.7,310 210.7,307.5 210.7,312.5" fill="#222"/>
+<text x="222.2" y="314" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333">inout</text>
 </svg>
